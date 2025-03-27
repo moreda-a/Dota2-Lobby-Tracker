@@ -1,0 +1,46 @@
+{
+  "winners": [
+    {
+      "player": "Diablo",
+      "hero": "Mars"
+    },
+    {
+      "player": "Manik",
+      "hero": "Night Stalker"
+    },
+    {
+      "player": "Masoud",
+      "hero": "Lycan"
+    },
+    {
+      "player": "Sasi",
+      "hero": "Spirit Breaker"
+    },
+    {
+      "player": "Roham",
+      "hero": "Slardar"
+    }
+  ],
+  "losers": [
+    {
+      "player": "Sina",
+      "hero": "Anti-Mage"
+    },
+    {
+      "player": "Sadra",
+      "hero": "Bloodseeker"
+    },
+    {
+      "player": "Reza",
+      "hero": "Bounty Hunter"
+    },
+    {
+      "player": "Mahyar",
+      "hero": "Broodmother"
+    },
+    {
+      "player": "Hatef",
+      "hero": "Drow Ranger"
+    }
+  ]
+}
